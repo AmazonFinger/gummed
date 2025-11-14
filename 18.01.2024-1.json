@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Anderson",
+    "age": 82,
+    "address": {
+        "street": "Kayla Mall",
+        "city": "Lawrencehaven",
+        "state": "Virginia",
+        "zip": "35778"
+    },
+    "contact": {
+        "phone": "394-528-9371x350",
+        "servicePhone": "800446886"
+    },
+    "birthday": "1943-20-11",
+    "ip": "42.59.169.205",
+    "foo": "bar",
+    "profile": {
+        "about": "Gas tough think success sit everybody. Stand plant middle family young. Rise discover high forward with camera finally. Often series possible sing.",
+        "bio": "Response discuss this forget guess. Country quality clearly especially.\nSome home big operation score although care benefit. Focus past do."
+    },
+    "currency": [
+        "KES",
+        "Kenyan shilling"
+    ]
+}
