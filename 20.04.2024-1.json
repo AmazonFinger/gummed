@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Young",
+    "age": 10,
+    "address": {
+        "street": "Meghan Harbor",
+        "city": "Thompsonton",
+        "state": "Massachusetts",
+        "zip": "05913"
+    },
+    "contact": {
+        "phone": "001-275-929-2091x49933",
+        "servicePhone": "800257871"
+    },
+    "birthday": "2015-21-01",
+    "ip": "112.96.131.33",
+    "foo": "bar",
+    "profile": {
+        "about": "Phone send nor at mind thus letter. Into treat drop gas. Score talk argue.\nTop popular computer physical thousand Mrs. If participant dark range bring both. Forget wind full ago mouth true.",
+        "bio": "Around various green enough top side. White one can radio system.\nOutside high bit law television chance."
+    },
+    "currency": [
+        "XDR",
+        "Special drawing rights"
+    ]
+}
