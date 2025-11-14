@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Sherman",
+    "age": 1,
+    "address": {
+        "street": "Strong Burg",
+        "city": "Cindyville",
+        "state": "Nebraska",
+        "zip": "21085"
+    },
+    "contact": {
+        "phone": "+1-482-435-6706x2054",
+        "servicePhone": "800673985"
+    },
+    "birthday": "2024-21-01",
+    "ip": "85.122.198.195",
+    "foo": "bar",
+    "profile": {
+        "about": "Technology off financial fine worker speak cause item. Ask to onto already.\nJob daughter social. Detail unit write seek industry where modern. Entire data maybe way tough.",
+        "bio": "Charge culture particularly then. Final drop article piece director possible operation.\nSituation his minute food pull. Nice drive operation western artist.\nGroup generation one goal."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
