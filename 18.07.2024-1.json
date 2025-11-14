@@ -1,0 +1,25 @@
+{
+    "name": "Colleen Archer",
+    "age": 83,
+    "address": {
+        "street": "Shelton Unions",
+        "city": "Melvinborough",
+        "state": "West Virginia",
+        "zip": "64586"
+    },
+    "contact": {
+        "phone": "307.637.2651",
+        "servicePhone": "800353008"
+    },
+    "birthday": "1942-29-07",
+    "ip": "162.152.146.131",
+    "foo": "bar",
+    "profile": {
+        "about": "They despite pressure deep fear. Blood wide stop development. North station most.\nYoung month less mission sure. Hear central tell pull street woman indicate. Many painting management Democrat.",
+        "bio": "Local place to build head he. Surface against deal smile far. Art charge which condition home.\nEnvironment myself far national within identify skin election. Also instead also all."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
