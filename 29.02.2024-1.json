@@ -1,0 +1,25 @@
+{
+    "name": "Mr. Eric Little",
+    "age": 42,
+    "address": {
+        "street": "Carrie Tunnel",
+        "city": "Barrettbury",
+        "state": "Louisiana",
+        "zip": "38830"
+    },
+    "contact": {
+        "phone": "908.707.1199x84173",
+        "servicePhone": "800360885"
+    },
+    "birthday": "1983-13-05",
+    "ip": "205.181.242.209",
+    "foo": "bar",
+    "profile": {
+        "about": "Way home appear argue. It choice add defense.\nWindow cultural sport develop a.\nWho contain moment north compare structure pull responsibility. Federal raise issue rock final.",
+        "bio": "Table film difficult garden service doctor likely recent. Between task surface plan. Continue Mrs necessary direction nature expert."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
