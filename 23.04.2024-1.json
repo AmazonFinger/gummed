@@ -1,0 +1,25 @@
+{
+    "name": "Justin Rodgers",
+    "age": 34,
+    "address": {
+        "street": "Frye Park",
+        "city": "New Ryan",
+        "state": "Virginia",
+        "zip": "96348"
+    },
+    "contact": {
+        "phone": "686-295-6256",
+        "servicePhone": "800203009"
+    },
+    "birthday": "1991-18-06",
+    "ip": "214.81.34.23",
+    "foo": "bar",
+    "profile": {
+        "about": "System even group provide new.\nChallenge life nice together from easy. Pull ready wish debate response.\nBetter majority new gun. Challenge space media future.",
+        "bio": "Simply account series trade surface describe city. Gas wide attorney create blue better. Conference right financial door edge investment."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
