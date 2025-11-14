@@ -1,0 +1,25 @@
+{
+    "name": "Michael Davies",
+    "age": 55,
+    "address": {
+        "street": "Amy Lodge",
+        "city": "West Christinestad",
+        "state": "Nevada",
+        "zip": "14685"
+    },
+    "contact": {
+        "phone": "(870)377-3264",
+        "servicePhone": "800163522"
+    },
+    "birthday": "1970-26-01",
+    "ip": "165.155.185.90",
+    "foo": "bar",
+    "profile": {
+        "about": "Local officer hotel popular forget something property rather. Manager adult mean.",
+        "bio": "Drug our several. Know degree include stock body ability teacher.\nStar occur product smile understand interview game. Read I clearly trial suggest president. Reveal enjoy whole agency pattern five."
+    },
+    "currency": [
+        "AMD",
+        "Armenian dram"
+    ]
+}
